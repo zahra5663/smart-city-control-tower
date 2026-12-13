@@ -1,0 +1,50 @@
+Zahra Saboor (532524) | Zainab Khalid (510899) | Umema Sufyan (529059)
+TASK 1: RIVAL AGENT
+instance 807057cb | rival: interceptor, search depth 5 | slip 0.2 | wind 0.15 | window 7x7 | rival speed 0.6 | agent depth 4
+evaluation function (4 features): {'delivered': 100.0, 'cost': 1.0, 'safety': 3.0, 'margin': 3.0}
+  delivered = parcels delivered, cost = path cost so far + heuristic cost to finish, safety = distance to rival (capped at 8), margin = how many steps earlier we reach a stop than the rival (capped at +-10)
+
+NODES SEARCHED (mean over 8 start positions, agent to move, interceptor evaluation for the rival)
+  depth     Minimax   AlphaBeta  AB+ordering  AB saves  ordered saves  values equal
+      1           6           6            6      0.0%           0.0%           yes
+      2          16          16           11      1.6%          29.5%           yes
+      3          57          52           26      8.8%          53.9%           yes
+      4         205         138           50     32.5%          75.7%           yes
+      5         663         395          104     40.4%          84.4%           yes
+      6        2272        1007          188     55.7%          91.7%           yes
+      7        8406        3030          388     64.0%          95.4%           yes
+  (AB saves = share of Minimax nodes that Alpha-Beta did not have to visit; the root value is identical)
+Zahra Saboor (532524) | Zainab Khalid (510899) | Umema Sufyan (529059)
+
+WEIGHT TUNING (60 games per weight set, tuning seeds only; delivered=100, cost=1 fixed)
+   safety  margin  win  draw  loss  mean cost (wins)
+      1.0     1.0   30     0    30             130.1
+      1.0     3.0   31     0    29             143.8
+      1.0     6.0   28     2    30             129.0
+      3.0     1.0   29     1    30             137.5
+      3.0     3.0   25     2    33             129.2
+      3.0     6.0   29     1    30             138.3
+      6.0     1.0   11    29    20             167.5
+      6.0     3.0   21     9    30             157.7
+      6.0     6.0   29     2    29             137.2
+  tuning took 18s; best (most wins, then fewest losses, then lowest cost): safety=1.0, margin=3.0
+  note: wins differ by only 20 of 60 games across the grid, so differences between neighbouring weight sets are small compared with the game-to-game noise
+Zahra Saboor (532524) | Zainab Khalid (510899) | Umema Sufyan (529059)
+
+FINAL EVALUATION (100 new games per setting, same games for every setting, Wilson 95% confidence intervals)
+  setting                         wins  draws  losses   win rate [95% CI]       loss rate [95% CI]      
+  tuned weights                     56      0      44   0.56 [0.46, 0.65]      0.44 [0.35, 0.54]
+  default weights                   55      1      44   0.55 [0.45, 0.64]      0.44 [0.35, 0.54]
+  ablation: no safety/margin        57      0      43   0.57 [0.47, 0.66]      0.43 [0.34, 0.53]
+  tuned weights: {'delivered': 100.0, 'cost': 1.0, 'safety': 1.0, 'margin': 3.0}
+Zahra Saboor (532524) | Zainab Khalid (510899) | Umema Sufyan (529059)
+
+REPLANNING (tuned weights)
+  moves made: 3219 in 100 games | slips: 639 | wind pushes: 426 | moves that ended somewhere else than planned (replan needed): 983
+  replans per game: 9.83 | replan rate per move: 30.5% (slip probability 0.2, wind probability 0.15) | games with at least one replan: 100/100
+  (the vehicle searches again from its real position before every move, so a slip costs no extra machinery: the next search starts from the new cell)
+  mean nodes per vehicle move at depth 4: 52
+Zahra Saboor (532524) | Zainab Khalid (510899) | Umema Sufyan (529059)
+
+files written to results/: task1_report.txt, task1_nodes.csv, task1_games.csv, task1_nodes.png, task1_results.png
+Zahra Saboor (532524) | Zainab Khalid (510899) | Umema Sufyan (529059)

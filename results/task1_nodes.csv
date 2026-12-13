@@ -1,0 +1,9 @@
+# Zahra Saboor (532524) | Zainab Khalid (510899) | Umema Sufyan (529059)
+depth,minimax,alphabeta,alphabeta_ordered,values_equal
+1,6.0,6.0,6.0,True
+2,16.1,15.9,11.4,True
+3,56.6,51.6,26.1,True
+4,205.1,138.5,49.9,True
+5,663.0,395.1,103.8,True
+6,2272.5,1006.9,188.0,True
+7,8406.0,3029.6,388.1,True

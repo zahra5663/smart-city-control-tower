@@ -1,0 +1,6 @@
+# Zahra Saboor (532524) | Zainab Khalid (510899) | Umema Sufyan (529059)
+method,instance,status,assignments,time_s,violations
+backtracking MRV+FC,daily,solved,46,0.080,0
+min-conflicts (8/10 solved),daily,8/10,15762,2.415,0
+backtracking MRV+FC,stress,timeout,790784,30.010,
+min-conflicts (8/10 solved),stress,8/10,17492,5.917,0

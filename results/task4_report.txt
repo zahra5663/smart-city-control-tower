@@ -1,0 +1,44 @@
+Zahra Saboor (532524) | Zainab Khalid (510899) | Umema Sufyan (529059)
+TASK 4: INTEGRATED SYSTEM, C0 / C1 / C2 OVER SIMULATED DAYS
+20 days | 45 parcels per day | fleet 4 | slots 8 | rival: interceptor, speed 0.6 | lambda 1.36
+disruptions: slot 4 rival_swarm (target 3); slot 5 road_closure (target 0); slot 6 vehicle_breakdown (target 0)
+simulation took 133s
+
+EVENTS ON DAY 0
+  [C0] day 0: slot 4 rival_swarm (target 3)
+  [C0] day 0: slot 5 road_closure (target 0)
+      road closed: 1 cells
+  [C0] day 0: slot 6 vehicle_breakdown (target 0)
+      vehicle 0 out of service
+      CSP schedule of 45 parcels: solved by backtracking
+  [C1] day 0: slot 4 rival_swarm (target 3)
+  [C1] day 0: slot 5 road_closure (target 0)
+      road closed: 5 cells
+      CSP re-schedule of 14 parcels: solved by backtracking
+  [C1] day 0: slot 6 vehicle_breakdown (target 0)
+      vehicle 0 out of service
+      CSP re-schedule of 11 parcels: no solution in time, greedy fallback
+      CSP schedule of 45 parcels: solved by backtracking
+  [C2] day 0: slot 4 rival_swarm (target 3)
+  [C2] day 0: slot 5 road_closure (target 0)
+      road closed: 5 cells
+      CSP re-schedule of 17 parcels: solved by backtracking
+  [C2] day 0: slot 6 vehicle_breakdown (target 0)
+      vehicle 0 out of service
+      CSP re-schedule of 15 parcels: no solution in time, greedy fallback
+
+RESULTS: mean and 95% confidence interval (t distribution) over 20 days
+  configuration                         on-time rate        total route cost       rival interceptions
+  C0 OEL planner only                 0.521 +- 0.043          829.5 +- 109.5             6.65 +- 1.47
+  C1 = C0 + CSP schedule              0.718 +- 0.054         2046.5 +- 194.1            14.20 +- 2.88
+  C2 = C1 + risk-aware costs          0.699 +- 0.068         2062.1 +- 198.1            15.40 +- 3.11
+
+PAIRED DIFFERENCES (same day, same parcels and conditions; mean and 95% CI; CI excluding 0 = significant)
+  C1 - C0: on-time +0.197 +- 0.071* | cost +1217.060 +- 177.414* | interceptions +7.550 +- 2.403*
+  C2 - C1: on-time -0.019 +- 0.051 | cost +15.575 +- 136.105 | interceptions +1.200 +- 1.702
+  C2 - C0: on-time +0.178 +- 0.073* | cost +1232.635 +- 205.118* | interceptions +8.750 +- 2.581*
+  parcels delivered at all: C0 1.000, C1 1.000, C2 1.000 | replans per day: C0 62, C1 152, C2 153
+Zahra Saboor (532524) | Zainab Khalid (510899) | Umema Sufyan (529059)
+
+files written to results/: task4_report.txt, task4_days.csv, task4_configs.png
+Zahra Saboor (532524) | Zainab Khalid (510899) | Umema Sufyan (529059)

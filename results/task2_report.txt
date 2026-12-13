@@ -1,0 +1,29 @@
+Zahra Saboor (532524) | Zainab Khalid (510899) | Umema Sufyan (529059)
+TASK 2: FLEET SCHEDULING (CSP)
+fleet 4 | capacity 7 per slot | capabilities [['standard', 'fragile', 'hazmat'], ['standard', 'fragile'], ['standard', 'hazmat'], ['standard', 'fragile']] | slots 8 | window width 3 | charging bays 1 | twists ['wind_drift', 'teleport_tunnels']
+travel model: SLOT_TIME = 40.0, SLACK = 12.0
+
+CONSTRAINT TABLE
+  id name                type    rule                                                                    note
+  a  time window         unary   slot in [earliest_i, latest_i]                                          window width = time_window_width_slots
+  b  special parcels     unary   class_i in capabilities[vehicle_i]                                      fragile / hazmat: only capable vehicles
+  c  capacity            global  #{parcels of one vehicle in one slot} <= vehicle_capacity               one slot = one trip
+  d  travel time         binary  same vehicle: cost(a,b) <= SLOT_TIME*|slot_a-slot_b| + SLACK            cost() = OEL planner, tunnels included
+  e  depot               global  #{vehicles at the depot in a slot} <= charging_bays                     only parcels loaded at the depot count
+  f  wind drift (twist)  unary   fragile parcel => slot not in high-wind slots                           from twist wind_drift
+Zahra Saboor (532524) | Zainab Khalid (510899) | Umema Sufyan (529059)
+
+instances built in 0.0s: daily 45 parcels, stress 143 parcels (32 vehicle-slots, capacity 7 each)
+  daily: classes {'standard': 32, 'fragile': 8, 'hazmat': 5}, depot parcels 2, high-wind slots [0, 6], domain size min/mean/max = 6/10.4/12
+  stress: classes {'standard': 111, 'fragile': 15, 'hazmat': 17}, depot parcels 15, high-wind slots [2, 7], domain size min/mean/max = 6/10.8/12
+
+RESULTS (assignments tried = every time a variable is given a value)
+  method                                        instance status        assignments  time (s)  violations
+  backtracking MRV+FC                           daily    solved                 46      0.08           0
+  min-conflicts (mean of 10 runs)               daily    8/10                15762      2.41           0
+    unsolved runs ended with [2, 2] remaining conflicts after 60000 steps
+  backtracking MRV+FC                           stress   timeout            790784     30.01           -
+  min-conflicts (mean of 10 runs)               stress   8/10                17492      5.92           0
+    unsolved runs ended with [10, 38] remaining conflicts after 60000 steps
+  violations = total constraint violations found by the independent checker (0 = valid schedule)
+Zahra Saboor (532524) | Zainab Khalid (510899) | Umema Sufyan (529059)

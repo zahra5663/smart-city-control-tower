@@ -1,0 +1,7 @@
+# Zahra Saboor (532524) | Zainab Khalid (510899) | Umema Sufyan (529059)
+query,exact,rs_1000,accepted_1000,rs_100000,accepted_100000,mae_1000,mae_100000
+"Q1 P(delay | rain, rush hour)",0.524704,0.536082,97,0.525574,10362,0.044904,0.003664
+"Q2 P(delay | congestion)",0.521091,0.475285,263,0.522481,26845,0.024039,0.002184
+"Q3a P(roadworks | congestion)",0.287151,0.297297,296,0.287976,27037,0.020550,0.002545
+"Q3b P(roadworks | congestion, rush hour)",0.216174,0.294872,156,0.218320,16627,0.028402,0.003558
+"Q4 P(delay | rain, rush, sensor_outage, roadworks)",0.724847,1.000000,2,0.670157,191,0.272898,0.024802

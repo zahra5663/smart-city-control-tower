@@ -1,0 +1,87 @@
+Zahra Saboor (532524) | Zainab Khalid (510899) | Umema Sufyan (529059)
+TASK 3: DELIVERY RISK
+extra causes: ['sensor_outage', 'roadworks'] | lambda = 1.36 | simulator runs = 5000
+graph edges: weather->congestion, rush_hour->congestion, roadworks->congestion, weather->delay, congestion->delay, sensor_outage->delay, roadworks->delay
+late threshold (90th percentile of actual/planned cost in benign conditions): 2.839
+simulated 5000 deliveries: P(delay=1) = 0.295, P(congestion=1) = 0.270
+
+PROBABILITY TABLES (estimated by counting, Laplace alpha = 1)
+state 1 means: weather=rain, rush_hour=rush hour, congestion=congested, delay=late, extra causes=active
+
+P(weather=1) = 0.2905   (n=5000)
+
+P(rush_hour=1) = 0.3561   (n=5000)
+
+P(sensor_outage=1) = 0.1008   (n=5000)
+
+P(roadworks=1) = 0.1577   (n=5000)
+
+P(congestion=1 | weather, rush_hour, roadworks)
+         weather       rush_hour       roadworks      n    P(1)
+               0               0               0   1929  0.0772
+               0               0               1    361  0.3802
+               0               1               0   1057  0.4240
+               0               1               1    201  0.6305
+               1               0               0    788  0.2038
+               1               0               1    142  0.4792
+               1               1               0    438  0.4682
+               1               1               1     84  0.6744
+
+P(delay=1 | weather, congestion, sensor_outage, roadworks)
+         weather      congestion   sensor_outage       roadworks      n    P(1)
+               0               0               0               0   2155  0.1136
+               0               0               0               1    268  0.2519
+               0               0               1               0    235  0.3544
+               0               0               1               1     30  0.3750
+               0               1               0               0    532  0.3577
+               0               1               0               1    236  0.5126
+               0               1               1               0     64  0.6364
+               0               1               1               1     28  0.7333
+               1               0               0               0    772  0.3243
+               1               0               0               1     93  0.5789
+               1               0               1               0     89  0.5714
+               1               0               1               1      8  0.7000
+               1               1               0               0    333  0.6448
+               1               1               0               1    108  0.7545
+               1               1               1               0     32  0.7353
+               1               1               1               1     17  0.7368
+
+Zahra Saboor (532524) | Zainab Khalid (510899) | Umema Sufyan (529059)
+
+EXACT INFERENCE (pgmpy, variable elimination)
+  Q1 P(delay | rain, rush hour)                           = 0.5247
+  Q2 P(delay | congestion)                                = 0.5211
+  Q3a P(roadworks | congestion)                           = 0.2872
+  Q3b P(roadworks | congestion, rush hour)                = 0.2162
+  Q4 P(delay | rain, rush, sensor_outage, roadworks)      = 0.7248
+  explaining away: P(roadworks) = 0.1577 -> 0.2872 after seeing congestion -> 0.2162 after also seeing rush hour (confirmed: rush hour explains the congestion, so roadworks becomes less likely)
+  self-check: pgmpy vs plain enumeration over the joint distribution, max |difference| = 3.33e-16
+Zahra Saboor (532524) | Zainab Khalid (510899) | Umema Sufyan (529059)
+
+REJECTION SAMPLING vs EXACT (one run per size; MAE over 20 repeats)
+  query                                                     exact   RS1000   acc   RS100k    acc    MAE1k  MAE100k
+  Q1 P(delay | rain, rush hour)                            0.5247   0.5361    97   0.5256  10362   0.0449   0.0037
+  Q2 P(delay | congestion)                                 0.5211   0.4753   263   0.5225  26845   0.0240   0.0022
+  Q3a P(roadworks | congestion)                            0.2872   0.2973   296   0.2880  27037   0.0205   0.0025
+  Q3b P(roadworks | congestion, rush hour)                 0.2162   0.2949   156   0.2183  16627   0.0284   0.0036
+  Q4 P(delay | rain, rush, sensor_outage, roadworks)       0.7248   1.0000     2   0.6702    191   0.2729   0.0248
+  (n/a = no sample matched the evidence; rare evidence needs many more samples)
+Zahra Saboor (532524) | Zainab Khalid (510899) | Umema Sufyan (529059)
+
+RISK-AWARE PLANNING (rainy rush hour, extra causes active in zones)
+  placements tried (radius, route cells, position, route changed, risk-weighted cost saved): (1, 3, 0.25, yes, 0.6); (1, 3, 0.40, yes, 0.6); (1, 3, 0.55, no, 0.0); (1, 3, 0.70, no, 0.0); (2, 3, 0.25, no, 0.0); (2, 3, 0.40, no, 0.0); (2, 3, 0.55, yes, 0.6); (2, 3, 0.70, no, 0.0); (1, 6, 0.25, yes, 0.6); (1, 6, 0.40, yes, 0.6); (1, 6, 0.55, no, 0.0); (1, 6, 0.70, no, 0.0); (2, 6, 0.25, no, 0.0); (2, 6, 0.40, no, 0.0); (2, 6, 0.55, yes, 0.6); (2, 6, 0.70, no, 0.0); (3, 6, 0.25, no, 0.0); (3, 6, 0.40, no, 0.0); (3, 6, 0.55, no, 0.0); (3, 6, 0.70, no, 0.0)
+  scenario used: on-route zone radius 1 around 3 route cells at 25% of the route, route changed = True, risk-weighted cost saved = 0.6
+  P(delay | rain, rush, sensor_outage, roadworks):
+    sensor_outage=0 roadworks=0: 0.4743  -> cost multiplier 1.645
+    sensor_outage=0 roadworks=1: 0.6974  -> cost multiplier 1.948
+    sensor_outage=1 roadworks=0: 0.6481  -> cost multiplier 1.881
+    sensor_outage=1 roadworks=1: 0.7248  -> cost multiplier 1.986
+  route              base cost  risk-aware cost  sum P(delay)  cells in zones
+  without risk            68.0            117.8         11.00               7
+  risk-aware              68.0            117.2         10.78               6
+  the route CHANGED at the same base cost (68.0): it simply avoids cells with higher P(delay).
+  visit order without risk: [(27, 26), (25, 26), (17, 21)]
+  visit order with risk   : [(27, 26), (25, 26), (17, 21)]
+
+files written to results/: task3_report.txt, task3_cpts.json, task3_dataset.csv, task3_sampling.csv, task3_graph.png, task3_route.png
+Zahra Saboor (532524) | Zainab Khalid (510899) | Umema Sufyan (529059)

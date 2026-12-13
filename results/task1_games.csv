@@ -1,0 +1,302 @@
+# Zahra Saboor (532524) | Zainab Khalid (510899) | Umema Sufyan (529059)
+setting,game,result,turns,cost,slips,winds,replans,agent_nodes
+tuned weights,0,loss,22,111.0,7,6,12,1261
+tuned weights,1,win,22,98.0,3,4,7,1182
+tuned weights,2,loss,36,135.0,7,4,11,2002
+tuned weights,3,win,30,148.0,6,6,9,1513
+tuned weights,4,win,35,147.0,5,5,10,1587
+tuned weights,5,win,28,125.0,5,5,10,1441
+tuned weights,6,win,28,110.0,4,6,10,1302
+tuned weights,7,win,22,87.0,3,2,4,1023
+tuned weights,8,win,28,105.0,5,4,9,1219
+tuned weights,9,win,53,247.0,10,12,21,2735
+tuned weights,10,loss,29,117.0,6,5,9,1347
+tuned weights,11,loss,22,79.0,7,0,7,1145
+tuned weights,12,loss,29,99.0,5,2,7,1515
+tuned weights,13,loss,17,60.0,5,2,7,960
+tuned weights,14,win,36,162.0,7,7,13,1848
+tuned weights,15,win,21,69.0,1,0,1,996
+tuned weights,16,loss,32,106.0,7,4,10,1604
+tuned weights,17,win,33,153.0,5,6,10,1667
+tuned weights,18,win,28,105.0,3,3,6,1485
+tuned weights,19,loss,31,115.0,5,2,7,1767
+tuned weights,20,win,25,87.0,5,3,7,1260
+tuned weights,21,loss,25,86.0,5,3,7,1358
+tuned weights,22,win,27,118.0,3,4,6,1276
+tuned weights,23,win,26,98.0,4,3,5,1264
+tuned weights,24,loss,76,280.0,14,9,21,4845
+tuned weights,25,loss,12,37.0,8,2,10,691
+tuned weights,26,win,27,114.0,5,4,7,1251
+tuned weights,27,win,26,101.0,4,3,7,1312
+tuned weights,28,loss,32,125.0,9,5,12,1675
+tuned weights,29,win,29,103.0,4,1,5,1409
+tuned weights,30,loss,12,47.0,2,2,4,721
+tuned weights,31,loss,36,165.0,10,10,20,2024
+tuned weights,32,win,43,178.0,9,4,13,2465
+tuned weights,33,win,29,118.0,4,4,8,1543
+tuned weights,34,win,24,94.0,4,3,7,1142
+tuned weights,35,loss,13,32.0,3,0,3,643
+tuned weights,36,loss,21,79.0,5,3,7,1076
+tuned weights,37,win,29,126.0,5,3,7,1532
+tuned weights,38,win,26,92.0,4,2,6,1174
+tuned weights,39,loss,47,177.0,14,4,15,2193
+tuned weights,40,loss,28,141.0,8,6,12,1481
+tuned weights,41,win,24,110.0,4,2,6,1390
+tuned weights,42,win,25,106.0,6,3,8,1268
+tuned weights,43,win,35,146.0,5,5,10,1729
+tuned weights,44,win,30,157.0,5,6,9,1515
+tuned weights,45,win,27,112.0,6,5,10,1206
+tuned weights,46,win,45,197.0,10,6,13,2588
+tuned weights,47,loss,30,124.0,7,3,10,1693
+tuned weights,48,win,32,129.0,6,4,10,1662
+tuned weights,49,loss,30,132.0,9,4,13,1526
+tuned weights,50,loss,50,257.0,8,11,18,2894
+tuned weights,51,loss,40,169.0,7,8,14,2302
+tuned weights,52,win,44,215.0,10,9,19,2259
+tuned weights,53,win,27,102.0,4,4,8,1200
+tuned weights,54,loss,61,259.0,14,8,20,3215
+tuned weights,55,loss,34,163.0,6,7,12,1897
+tuned weights,56,loss,59,277.0,9,10,15,3465
+tuned weights,57,win,26,114.0,3,5,6,1472
+tuned weights,58,win,23,92.0,3,3,5,1121
+tuned weights,59,loss,35,121.0,7,3,10,1719
+tuned weights,60,loss,47,213.0,14,7,19,3068
+tuned weights,61,win,23,95.0,3,3,5,1252
+tuned weights,62,win,20,82.0,1,2,3,1057
+tuned weights,63,win,26,109.0,2,4,6,1433
+tuned weights,64,win,24,83.0,3,1,4,1183
+tuned weights,65,loss,27,90.0,4,2,6,1424
+tuned weights,66,loss,16,81.0,2,4,6,972
+tuned weights,67,loss,28,116.0,7,2,8,1677
+tuned weights,68,loss,30,107.0,12,3,14,1546
+tuned weights,69,loss,44,158.0,10,5,14,2413
+tuned weights,70,loss,25,105.0,7,3,9,1543
+tuned weights,71,win,26,114.0,5,1,6,1311
+tuned weights,72,loss,39,165.0,13,6,18,2062
+tuned weights,73,win,24,92.0,4,1,5,1175
+tuned weights,74,win,42,154.0,5,6,10,1886
+tuned weights,75,loss,30,123.0,7,4,10,1471
+tuned weights,76,loss,31,118.0,8,4,10,1640
+tuned weights,77,win,59,266.0,15,8,21,3316
+tuned weights,78,win,43,147.0,6,1,6,2689
+tuned weights,79,loss,30,119.0,7,2,9,1572
+tuned weights,80,win,20,78.0,0,2,2,1003
+tuned weights,81,win,30,109.0,5,5,10,1551
+tuned weights,82,win,26,132.0,5,4,8,1333
+tuned weights,83,loss,36,144.0,6,4,9,1725
+tuned weights,84,win,32,102.0,7,1,8,1438
+tuned weights,85,win,21,75.0,1,1,2,990
+tuned weights,86,loss,30,125.0,8,4,12,1590
+tuned weights,87,win,25,83.0,5,1,6,1227
+tuned weights,88,loss,90,424.0,21,16,32,5575
+tuned weights,89,win,31,138.0,3,5,8,1510
+tuned weights,90,win,22,96.0,2,4,6,1068
+tuned weights,91,loss,35,137.0,10,5,13,1809
+tuned weights,92,win,78,344.0,18,9,24,4689
+tuned weights,93,loss,19,83.0,7,1,7,1167
+tuned weights,94,loss,22,77.0,3,2,5,1163
+tuned weights,95,win,24,89.0,3,1,3,971
+tuned weights,96,loss,42,237.0,5,8,12,2651
+tuned weights,97,win,61,220.0,16,7,22,3190
+tuned weights,98,win,28,107.0,5,2,6,1469
+tuned weights,99,win,41,172.0,10,6,14,2214
+default weights,0,loss,22,111.0,7,6,12,1198
+default weights,1,win,22,98.0,3,4,7,1170
+default weights,2,loss,36,141.0,7,5,12,2059
+default weights,3,win,30,148.0,6,6,9,1513
+default weights,4,win,35,147.0,5,5,10,1590
+default weights,5,win,28,125.0,5,5,10,1461
+default weights,6,win,28,110.0,4,6,10,1297
+default weights,7,win,22,87.0,3,2,4,1039
+default weights,8,loss,19,67.0,4,3,7,1028
+default weights,9,loss,40,178.0,8,9,17,2195
+default weights,10,win,35,178.0,7,7,12,1790
+default weights,11,loss,22,79.0,7,0,7,1196
+default weights,12,loss,29,99.0,5,2,7,1529
+default weights,13,loss,17,60.0,5,2,7,973
+default weights,14,win,36,162.0,7,7,13,1802
+default weights,15,win,21,69.0,1,0,1,996
+default weights,16,loss,32,106.0,7,4,10,1624
+default weights,17,win,33,153.0,5,6,10,1652
+default weights,18,loss,34,134.0,6,3,9,1765
+default weights,19,loss,31,115.0,5,2,7,1743
+default weights,20,win,25,87.0,5,3,7,1254
+default weights,21,loss,25,86.0,5,3,7,1389
+default weights,22,win,27,118.0,3,4,6,1276
+default weights,23,win,26,98.0,4,3,5,1272
+default weights,24,loss,76,288.0,14,9,21,4589
+default weights,25,loss,12,37.0,8,2,10,691
+default weights,26,win,27,114.0,5,4,7,1259
+default weights,27,win,26,101.0,4,3,7,1316
+default weights,28,loss,35,150.0,11,5,14,1813
+default weights,29,win,29,103.0,4,1,5,1411
+default weights,30,loss,12,47.0,2,2,4,759
+default weights,31,loss,36,165.0,10,10,20,1969
+default weights,32,win,78,331.0,15,8,22,4366
+default weights,33,win,29,111.0,4,4,8,1650
+default weights,34,win,24,94.0,4,3,7,1142
+default weights,35,loss,13,44.0,3,0,3,695
+default weights,36,loss,21,79.0,5,3,7,1060
+default weights,37,win,29,126.0,5,3,7,1548
+default weights,38,win,26,92.0,4,2,6,1176
+default weights,39,loss,47,177.0,14,4,15,2162
+default weights,40,loss,28,141.0,8,6,12,1480
+default weights,41,win,24,110.0,4,2,6,1437
+default weights,42,win,25,106.0,6,3,8,1227
+default weights,43,win,35,146.0,5,5,10,1737
+default weights,44,win,30,157.0,5,6,9,1473
+default weights,45,win,27,112.0,6,5,10,1209
+default weights,46,win,45,197.0,10,6,13,2527
+default weights,47,loss,30,124.0,7,3,10,1706
+default weights,48,win,32,129.0,6,4,10,1629
+default weights,49,loss,30,132.0,9,4,13,1408
+default weights,50,win,71,313.0,12,13,25,3701
+default weights,51,loss,39,158.0,7,8,14,2072
+default weights,52,win,44,215.0,10,9,19,2272
+default weights,53,win,27,102.0,4,4,8,1202
+default weights,54,draw,120,243.0,6,5,10,10221
+default weights,55,loss,34,163.0,6,7,12,1838
+default weights,56,win,48,210.0,6,6,10,2610
+default weights,57,win,26,114.0,3,5,6,1415
+default weights,58,win,23,92.0,3,3,5,1121
+default weights,59,win,52,196.0,9,4,13,2616
+default weights,60,loss,93,269.0,12,8,18,8654
+default weights,61,win,23,95.0,3,3,5,1206
+default weights,62,win,20,82.0,1,2,3,1074
+default weights,63,win,26,109.0,2,4,6,1405
+default weights,64,win,24,83.0,3,1,4,1197
+default weights,65,loss,27,90.0,4,2,6,1434
+default weights,66,loss,16,81.0,2,4,6,1043
+default weights,67,win,48,189.0,10,6,14,2678
+default weights,68,loss,30,107.0,12,3,14,1513
+default weights,69,loss,44,158.0,10,5,14,2327
+default weights,70,loss,25,105.0,7,3,9,1541
+default weights,71,win,24,90.0,4,1,5,1042
+default weights,72,loss,39,165.0,13,6,18,2028
+default weights,73,win,24,92.0,4,1,5,1186
+default weights,74,win,42,151.0,5,6,10,1813
+default weights,75,loss,30,123.0,7,4,10,1441
+default weights,76,loss,31,118.0,8,4,10,1635
+default weights,77,loss,41,155.0,12,5,15,1857
+default weights,78,loss,45,144.0,7,1,7,2598
+default weights,79,loss,30,112.0,7,2,9,1548
+default weights,80,win,20,78.0,0,2,2,1004
+default weights,81,loss,56,262.0,12,10,19,3134
+default weights,82,win,26,132.0,5,4,8,1349
+default weights,83,loss,36,144.0,6,4,9,1709
+default weights,84,win,32,102.0,7,1,8,1441
+default weights,85,win,21,75.0,1,1,2,982
+default weights,86,loss,30,125.0,8,4,12,1475
+default weights,87,win,25,83.0,5,1,6,1174
+default weights,88,loss,93,440.0,22,17,34,5177
+default weights,89,win,31,138.0,3,5,8,1465
+default weights,90,win,22,96.0,2,4,6,1068
+default weights,91,loss,35,137.0,10,5,13,1767
+default weights,92,loss,76,317.0,18,10,25,4187
+default weights,93,loss,19,83.0,7,1,7,1142
+default weights,94,win,31,134.0,4,3,7,1591
+default weights,95,win,24,89.0,3,1,3,973
+default weights,96,loss,37,222.0,4,8,11,2109
+default weights,97,win,61,221.0,16,7,22,3188
+default weights,98,win,28,107.0,5,2,6,1476
+default weights,99,win,41,169.0,10,6,14,2098
+ablation: no safety/margin,0,loss,22,92.0,7,6,12,1144
+ablation: no safety/margin,1,win,22,92.0,3,4,7,1107
+ablation: no safety/margin,2,loss,36,135.0,7,4,11,1901
+ablation: no safety/margin,3,win,30,148.0,6,6,9,1513
+ablation: no safety/margin,4,win,27,103.0,4,2,6,1262
+ablation: no safety/margin,5,win,28,125.0,5,5,10,1383
+ablation: no safety/margin,6,win,28,110.0,4,6,10,1223
+ablation: no safety/margin,7,win,22,87.0,3,2,4,955
+ablation: no safety/margin,8,win,28,105.0,5,4,9,1198
+ablation: no safety/margin,9,win,39,187.0,7,9,16,1911
+ablation: no safety/margin,10,loss,29,117.0,6,5,9,1320
+ablation: no safety/margin,11,loss,22,79.0,7,0,7,1092
+ablation: no safety/margin,12,loss,29,99.0,5,2,7,1412
+ablation: no safety/margin,13,loss,17,60.0,5,2,7,910
+ablation: no safety/margin,14,win,36,160.0,7,8,14,1745
+ablation: no safety/margin,15,win,21,69.0,1,0,1,995
+ablation: no safety/margin,16,loss,32,106.0,7,4,10,1569
+ablation: no safety/margin,17,win,33,153.0,5,6,10,1578
+ablation: no safety/margin,18,win,28,105.0,3,3,6,1397
+ablation: no safety/margin,19,loss,31,115.0,5,2,7,1665
+ablation: no safety/margin,20,win,25,87.0,5,3,7,1220
+ablation: no safety/margin,21,loss,25,86.0,5,3,7,1237
+ablation: no safety/margin,22,win,27,118.0,3,4,6,1235
+ablation: no safety/margin,23,win,26,98.0,4,3,5,1264
+ablation: no safety/margin,24,loss,40,172.0,7,4,10,2087
+ablation: no safety/margin,25,loss,23,88.0,11,5,16,1199
+ablation: no safety/margin,26,win,27,114.0,5,4,7,1251
+ablation: no safety/margin,27,win,26,101.0,4,3,7,1259
+ablation: no safety/margin,28,loss,32,146.0,9,5,12,1469
+ablation: no safety/margin,29,win,29,103.0,4,1,5,1354
+ablation: no safety/margin,30,loss,12,47.0,2,2,4,607
+ablation: no safety/margin,31,loss,30,152.0,8,11,18,1533
+ablation: no safety/margin,32,win,43,171.0,9,4,13,2296
+ablation: no safety/margin,33,win,29,118.0,4,4,8,1493
+ablation: no safety/margin,34,win,24,94.0,4,3,7,1142
+ablation: no safety/margin,35,loss,13,32.0,3,0,3,629
+ablation: no safety/margin,36,loss,21,79.0,5,3,7,1038
+ablation: no safety/margin,37,win,29,126.0,5,3,7,1509
+ablation: no safety/margin,38,win,26,92.0,4,2,6,1172
+ablation: no safety/margin,39,win,40,168.0,10,6,12,1872
+ablation: no safety/margin,40,loss,31,145.0,8,7,13,1645
+ablation: no safety/margin,41,win,24,100.0,4,2,6,1172
+ablation: no safety/margin,42,win,32,129.0,8,3,10,1524
+ablation: no safety/margin,43,loss,15,59.0,4,3,7,723
+ablation: no safety/margin,44,win,30,157.0,5,6,9,1459
+ablation: no safety/margin,45,win,27,112.0,6,5,10,1195
+ablation: no safety/margin,46,win,45,197.0,10,6,13,2425
+ablation: no safety/margin,47,loss,30,124.0,7,3,10,1494
+ablation: no safety/margin,48,win,32,129.0,6,4,10,1594
+ablation: no safety/margin,49,loss,30,132.0,9,4,13,1353
+ablation: no safety/margin,50,loss,24,104.0,6,8,13,1219
+ablation: no safety/margin,51,loss,39,158.0,7,8,14,2070
+ablation: no safety/margin,52,win,44,215.0,10,9,19,2191
+ablation: no safety/margin,53,loss,14,51.0,2,4,6,730
+ablation: no safety/margin,54,loss,61,259.0,14,8,20,3317
+ablation: no safety/margin,55,loss,34,151.0,6,7,12,1729
+ablation: no safety/margin,56,loss,24,74.0,3,1,4,1361
+ablation: no safety/margin,57,win,26,105.0,3,5,6,1326
+ablation: no safety/margin,58,win,23,92.0,3,3,5,1121
+ablation: no safety/margin,59,loss,64,216.0,13,6,19,3347
+ablation: no safety/margin,60,loss,50,236.0,15,8,21,2958
+ablation: no safety/margin,61,win,26,127.0,3,4,6,1361
+ablation: no safety/margin,62,win,20,82.0,1,2,3,1026
+ablation: no safety/margin,63,win,26,109.0,2,4,6,1358
+ablation: no safety/margin,64,win,30,123.0,4,3,6,1316
+ablation: no safety/margin,65,win,40,160.0,6,5,11,2122
+ablation: no safety/margin,66,loss,16,81.0,2,4,6,861
+ablation: no safety/margin,67,win,48,189.0,10,6,14,2682
+ablation: no safety/margin,68,win,39,163.0,12,4,14,1833
+ablation: no safety/margin,69,loss,44,158.0,10,5,14,2168
+ablation: no safety/margin,70,loss,14,75.0,5,2,6,721
+ablation: no safety/margin,71,win,30,137.0,7,2,8,1213
+ablation: no safety/margin,72,loss,39,165.0,13,6,18,1978
+ablation: no safety/margin,73,win,24,92.0,4,1,5,1147
+ablation: no safety/margin,74,win,42,151.0,5,6,10,1763
+ablation: no safety/margin,75,loss,34,139.0,8,6,13,1624
+ablation: no safety/margin,76,loss,31,118.0,8,4,10,1552
+ablation: no safety/margin,77,win,59,248.0,15,8,21,2980
+ablation: no safety/margin,78,loss,45,144.0,7,1,7,2576
+ablation: no safety/margin,79,loss,30,111.0,7,3,10,1521
+ablation: no safety/margin,80,win,20,78.0,0,2,2,973
+ablation: no safety/margin,81,win,34,130.0,6,8,13,1516
+ablation: no safety/margin,82,win,29,119.0,5,3,7,1255
+ablation: no safety/margin,83,win,34,140.0,6,5,10,1549
+ablation: no safety/margin,84,win,32,102.0,7,1,8,1373
+ablation: no safety/margin,85,win,21,75.0,1,1,2,944
+ablation: no safety/margin,86,loss,30,125.0,8,4,12,1414
+ablation: no safety/margin,87,win,25,83.0,5,1,6,1129
+ablation: no safety/margin,88,loss,33,106.0,6,5,11,1796
+ablation: no safety/margin,89,win,31,138.0,3,5,8,1423
+ablation: no safety/margin,90,win,22,96.0,2,4,6,1058
+ablation: no safety/margin,91,loss,35,137.0,10,5,13,1731
+ablation: no safety/margin,92,loss,34,158.0,7,5,11,1829
+ablation: no safety/margin,93,loss,19,83.0,7,1,7,1045
+ablation: no safety/margin,94,loss,22,77.0,3,2,5,1058
+ablation: no safety/margin,95,win,24,89.0,3,1,3,969
+ablation: no safety/margin,96,loss,46,228.0,6,7,12,2586
+ablation: no safety/margin,97,win,28,117.0,5,3,8,1262
+ablation: no safety/margin,98,win,28,107.0,5,2,6,1426
+ablation: no safety/margin,99,win,43,170.0,10,6,15,1997
